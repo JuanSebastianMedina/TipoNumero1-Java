@@ -19,7 +19,6 @@ public class TipoNumero1 {
         // ENTRADA
         int numero;
         numero = Integer.parseInt(JOptionPane.showInputDialog("Ingrese un número"));
-
        // PROCESO Y SALIDA
        if (numero == 0) {
            JOptionPane.showMessageDialog(null, numero + " es cero.");

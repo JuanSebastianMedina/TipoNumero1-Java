@@ -1,0 +1,4 @@
+Manifest-Version: 1.0
+Created-By: 21.0.8 (Debian)
+Main-Class: tiponumero1.TipoNumero1
+
